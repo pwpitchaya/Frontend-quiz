@@ -1,3 +1,54 @@
+# 🌟 CIS COMMUNITY (Frontend-quiz)
+
+**ผู้พัฒนา:** นางสาวภวพิชญา คำวงษา  
+**รหัสนักศึกษา:** 663450042-8  
+**อีเมล:** pawapichaya.c@kkumail.com  
+**สาขา:** วิทยาการคอมพิวเตอร์และสารสนเทศ (Computer Science and Information Systems)  
+**ชั้นปีที่:** 3  
+**มหาวิทยาลัยขอนแก่น (Khon Kaen University)**  
+**รายวิชา:** IN403101 — Front-end Web Programming  
+
+📦 **GitHub Repository:** [https://github.com/pwpitchaya/Frontend-quiz](https://github.com/pwpitchaya/Frontend-quiz)  
+🚀 **Deploy (Vercel):** *[https://frontend-quiz-xi-ten.vercel.app/]*
+
+---
+
+## 🧭 บทนำ (Introduction)
+
+เว็บแอปพลิเคชันนี้เป็นส่วนหนึ่งของการประเมินผลรายวิชา **Front-end Web Programming**  
+โดยใช้ **Next.js (TypeScript + App Router)** และเชื่อมต่อกับ API ของสาขา  
+[CIS KKU Classroom API](https://cis.kku.ac.th/ss/classroomapi) เพื่อสร้างระบบจำลองชั้นเรียนออนไลน์ขนาดย่อม  
+ให้สามารถล็อกอิน ดูรายชื่อสมาชิก โพสต์ แสดงความคิดเห็น และกด Like/Unlike ได้ในระบบเดียว
+
+โทนสีหลักของเว็บไซต์คือ **เหลือง-เทา (Yellow-Gray Theme)** เพื่อให้ดูทันสมัยและเข้ากับสไตล์ CIS KKU
+
+---
+
+## 💡 ฟังก์ชันการทำงานหลัก (Main Features)
+
+| ฟังก์ชัน | รายละเอียด |
+|-----------|-------------|
+| 🔐 **Login System** | เข้าสู่ระบบด้วยอีเมลและรหัสผ่านผ่าน API ของ CIS |
+| 👥 **View Members** | แสดงรายชื่อสมาชิกในชั้นปีตามปีที่เข้าศึกษา |
+| 📝 **Post Status** | ผู้ใช้สามารถโพสต์ข้อความหรือสถานะได้ |
+| 💬 **Comment System** | แสดงความคิดเห็นใต้โพสต์ |
+| ❤️ **Like / Unlike** | กดถูกใจหรือยกเลิกถูกใจสถานะ |
+| 📱 **Responsive Design** | รองรับการแสดงผลทั้งคอมพิวเตอร์ แท็บเล็ต และมือถือ |
+
+---
+
+## 🎨 จุดเด่นและสิ่งที่เพิ่มเติม (Enhancements)
+
+- ดีไซน์โทน **เหลือง-เทา (Yellow-Gray)** ให้ความรู้สึกอบอุ่นและเรียบหรู  
+- เพิ่ม Navbar แบบ **Sticky** ที่แสดงชื่อผู้ใช้หลังเข้าสู่ระบบ  
+- ใช้ระบบ Routing ของ **Next.js App Router** แยกเส้นทางหน้าอย่างเป็นระเบียบ  
+  - `/login` — หน้าเข้าสู่ระบบ  
+  - `/feed` — หน้าฟีดโพสต์  
+  - `/members` — หน้ารายชื่อสมาชิก  
+- ปรับแต่ง UI ด้วย **Tailwind CSS** ให้โหลดเร็วและเป็นมิตรกับทุกหน้าจอ  
+- ตรวจสอบ token และสิทธิ์ก่อนเข้าหน้า feed/member (middleware)  
+- รองรับการเชื่อมต่อ API Key ส่วนบุคคลผ่าน Environment Variables (`NEXT_PUBLIC_API_BASE`, `NEXT_PUBLIC_API_KEY`)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
