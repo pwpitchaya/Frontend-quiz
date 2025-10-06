@@ -86,14 +86,14 @@ export default function LoginPage() {
         }
       }
 
-      const profile = await apiFetch(api.me);
-      setUser(profile);
-      router.push("/feed");
-    } catch (err: any) {
-      setError(err?.message ?? "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง");
-    } finally {
-      setBusy(false);
-    }
+} catch (err) {
+  const message =
+    err instanceof Error
+      ? err.message
+      : "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง";
+  setError(message);
+}
+
   }
 
   function handleRememberChange(nextValue: boolean) {
